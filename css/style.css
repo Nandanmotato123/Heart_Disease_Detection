@@ -1,0 +1,120 @@
+/* static/css/style.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    --card-bg: #ffffff;
+    --text-main: #2c3e50;
+    --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 15px 35px rgba(13, 110, 253, 0.15);
+}
+
+body {
+    background: var(--bg-gradient);
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-main);
+    min-height: 100vh;
+}
+
+/* Glassy Card Effect */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    border: none;
+    border-radius: 16px;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+h2, h3, h4, h5 {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* Custom Buttons */
+.btn {
+    border-radius: 50px; /* Pill shape */
+    padding: 10px 24px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.9rem;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #0d6efd, #0a58ca);
+    border: none;
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, #0a58ca, #0d6efd);
+    box-shadow: 0 6px 20px rgba(13, 110, 253, 0.4);
+    transform: translateY(-1px);
+}
+
+.btn-success {
+    background: linear-gradient(45deg, #198754, #157347);
+    border: none;
+    box-shadow: 0 4px 15px rgba(25, 135, 84, 0.3);
+}
+
+/* Image Styles */
+.ecg-image, .gradcam-image, .heatmap-image {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 12px;
+    border: 3px solid #fff;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.3s;
+}
+
+.ecg-image:hover, .gradcam-image:hover {
+    transform: scale(1.02);
+}
+
+/* Form Styles */
+.form-control {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #dee2e6;
+    background-color: #f8f9fa;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.15);
+    background-color: #fff;
+    border-color: var(--primary-color);
+}
+
+/* AI Explanation Box */
+.ai-insight-box {
+    background: linear-gradient(to right, #ffffff, #f1f8ff);
+    border-left: 5px solid var(--primary-color);
+    border-radius: 8px;
+    padding: 25px;
+}
+
+/* Status Badges in Tables */
+.badge-status {
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+.status-normal {
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+.status-abnormal {
+    background-color: #f8d7da;
+    color: #842029;
+}

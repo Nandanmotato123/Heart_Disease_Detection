@@ -1,0 +1,40 @@
+/* static/css/login.css */
+/* Overriding body for login specifically to have a medical tech background */
+body {
+    background: linear-gradient(rgba(13, 110, 253, 0.8), rgba(0, 0, 0, 0.7)), 
+                url('/static/images/heart_bg2.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 900px;
+}
+
+.auth-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.auth-card h3 {
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+    letter-spacing: -0.5px;
+}
+
+.form-floating > label {
+    color: #6c757d;
+}
+
+.btn-link {
+    text-decoration: none;
+    font-weight: 600;
+}
